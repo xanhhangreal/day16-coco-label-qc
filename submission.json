@@ -1,0 +1,23 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "",
+  "track": "E",
+  "status": "completed",
+  "protocol": {
+    "pool": "COCO 2017 validation, 60 images",
+    "evaluation_unit": "annotation",
+    "baseline": {
+      "name": "Class lookup only",
+      "seed": null
+    },
+    "proposed": {
+      "name": "Class mapping and annotation validation v1",
+      "seed": null
+    },
+    "split_rule": "Same 60 COCO image IDs and six synthetic fixtures for both methods",
+    "verification_rule": "Compare to hand-calculated fixtures and measure acceptance of source crowd regions",
+    "tolerance_px": 1,
+    "target_guideline": "README.md, Guideline v1",
+    "box_coordinates": "xyxy_pixel"
+  }
+}

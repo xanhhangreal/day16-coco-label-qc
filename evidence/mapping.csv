@@ -1,0 +1,13 @@
+source_class,target_class,action,rule,version
+car,car,converted,Individual with valid in-frame box,v1
+bus,large_vehicle,converted,Individual with valid in-frame box,v1
+truck,large_vehicle,converted,Individual with valid in-frame box,v1
+car,,review,Crowd: keep box and ignore. Unknown crowd flag: keep box for review.,v1
+bus,,review,Crowd: keep box and ignore. Unknown crowd flag: keep box for review.,v1
+truck,,review,Crowd: keep box and ignore. Unknown crowd flag: keep box for review.,v1
+car,car,review,Out of frame: retain mapped class and coordinates for review,v1
+bus,large_vehicle,review,Out of frame: retain mapped class and coordinates for review,v1
+truck,large_vehicle,review,Out of frame: retain mapped class and coordinates for review,v1
+car,,blocked,"Missing, non-finite, or non-positive box",v1
+bus,,blocked,"Missing, non-finite, or non-positive box",v1
+truck,,blocked,"Missing, non-finite, or non-positive box",v1

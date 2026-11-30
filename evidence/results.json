@@ -1,0 +1,30 @@
+{
+  "images": 60,
+  "annotations": 232,
+  "methods": {
+    "baseline": {
+      "status": {
+        "converted": 232,
+        "review": 0,
+        "blocked": 0
+      },
+      "box_errors": 0,
+      "crowd_accepted": 3,
+      "crowd_total": 3,
+      "synthetic_passed": 3,
+      "synthetic_total": 6
+    },
+    "proposed": {
+      "status": {
+        "converted": 229,
+        "review": 3,
+        "blocked": 0
+      },
+      "box_errors": 0,
+      "crowd_accepted": 0,
+      "crowd_total": 3,
+      "synthetic_passed": 6,
+      "synthetic_total": 6
+    }
+  }
+}
