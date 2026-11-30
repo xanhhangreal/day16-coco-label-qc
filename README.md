@@ -51,7 +51,13 @@ Môi trường đã kiểm tra dùng Python 3.12.10, Pillow 13.0.0 và kernel Ju
 1. Mở notebook ở phần **Hai annotation cùng lớp bus**. Hỏi người xem hai khung này có đóng góp hai xe vào dữ liệu đích hay không.
 2. Chạy ô ảnh crowd và đọc `iscrowd`, trạng thái và ID ngay trên hình. Lọc cùng ID trong CSV để truy quyết định.
 3. Chạy ca chạm mép và đối chiếu `[80,10,20,20] → [80,10,100,30]`. Mở bảng kết quả, đọc 3/3 và 0/3 rồi giải thích giới hạn.
-4. Trước khi gửi cho Lab Coach, điền mã nhóm trong `submission.json` và ghi tên cùng phần việc thực tế của từng thành viên tại đây. Chia sẻ thư mục bài qua repo hoặc notebook có quyền xem.
+### Đóng góp đã có minh chứng
+
+Nhóm **A-052**. Phiếu A ghi nhận lượt rà soát 33 mẫu. Phiếu B ghi nhận lượt rà soát độc lập trên 5 mẫu. Bản xuất ghi mã người đánh giá A và B. Tên và phân công theo thành viên cần nhóm xác nhận.
+
+### Tệp nộp
+
+Repo công khai chứa [cấu hình thử nghiệm](submission.json), [manifest dữ liệu](data_manifest.csv), [bảng ánh xạ](evidence/mapping.csv), [kết quả từng nhãn](evidence/annotations.csv) và [notebook có thể chạy lại](demo.ipynb). Trạng thái `completed` trong cấu hình áp dụng cho PoC tự động và sáu ca kiểm thử. Tiến độ rà soát độc lập được ghi ở phần QC bên dưới.
 
 ### Ghi công ảnh demo
 
